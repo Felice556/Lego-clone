@@ -1,0 +1,76 @@
+body {
+  background-color: #e0e0e0;
+}
+.order-summary__container {
+  width: 350px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #fff;
+}
+
+.order-summary__header {
+  margin-bottom: 20px;
+}
+
+.order-summary__row {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.order-summary__promo {
+  color: #555;
+  cursor: pointer;
+}
+
+.order-summary__success {
+  color: green;
+  font-weight: bold;
+}
+
+.order-summary__total {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.order-summary__iva {
+  color: gray;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  border-radius: 25px;
+  border: none;
+  margin-top: 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.order-summary__primary {
+  background: orange;
+  color: black;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.order-summary__paypal {
+  background: #0070ba;
+  color: white;
+}
+
+.order-summary__paypal.order-summary__outline {
+  background: #005ea6;
+}
+
+.order-summary__payment {
+  margin-top: 1rem;
+}
+.order-summary__small {
+  font-size: 13px;
+  color: #666;
+  margin: 1rem 0;
+}
