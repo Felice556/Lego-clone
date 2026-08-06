@@ -12,6 +12,10 @@ This project is part of the **Web Developer Course by [Develhope](https://www.de
 - CSS
 - Javascript
 
+## Disclaimer
+This project is created for educational purposes only.
+
+Lego and all related trademarks, logos and assets belong to their respective owners. This project is not affiliated with or endorsed by Lego.
 
 
 
