@@ -4,17 +4,15 @@ This project is part of the **Web Developer Course by [Develhope](https://www.de
 
 ## Project Overview
 - Team project exercise for learning web development from scratch.
-- Currently implemented using **HTML** and **CSS**.
-- The project will later expand to include **JavaScript**, **React**, and **TypeScript** for dynamic features and modern web interfaces.  
+- Currently implemented using **HTML5** - **CSS** - **Javascript**
+
 
 ## Current Technologies
 - HTML
 - CSS
+- Javascript
 
-## Future Improvements
-- Implement responsive design
-- Add JavaScript interactions
-- Explore React and TypeScript in later stages of the course
+
 
 ## Getting Started
 1. Clone this repository:  
