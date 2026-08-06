@@ -14,8 +14,3 @@ This project is part of the **Web Developer Course by [Develhope](https://www.de
 
 
 
-## Getting Started
-1. Clone this repository:  
-```bash
-https://github.com/NicolauAlfredo/lego-clone.git
-```
